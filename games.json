@@ -268,7 +268,8 @@
       "controls": "aim by using your mouse to hover over the zombies then right click to fire, some guns are automatic so all you have to do is hold down the right click instead of spam click like with the pistol.",
       "modes": "single player",
       "tips": "Keep moving. Standing still lets the zombies surround you. Watch your stats between rounds.",
-      "story": "Grave Rush is one of my own original games. It's where my zombie games started, and later I remade it in 3D with co-op. The 2D version stays up for anyone who likes the arcade original."
+      "story": "Grave Rush is one of my own original games. It's where my zombie games started, and later I remade it in 3D with co-op. The 2D version stays up for anyone who likes the arcade original.",
+      "updates": "First release"
     },
     {
       "id": "grave-rush-3d",
@@ -748,5 +749,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:41:57.712Z"
+  "updated": "2026-12-07T18:42:38.865Z"
 }
