@@ -516,7 +516,14 @@
         "arcade",
         "1p"
       ],
-      "description": "RJ's Frozen kitchen is a restaurant game where you take orders and put together different frozen treats for customers!! make milkshakes and ice creme and slushies, every frozen treat out their for any kind of customer, we dont discriminate! every one is welcome to get some of RJ's frozen treats. personally RJ likes the nut toppings."
+      "description": "RJ's Frozen kitchen is a restaurant game where you take orders and put together different frozen treats for customers!! make milkshakes and ice creme and slushies, every frozen treat out their for any kind of customer, we dont discriminate! every one is welcome to get some of RJ's frozen treats. personally RJ likes the nut toppings.",
+      "about": "RJ's Frozen Kitchen puts you behind the counter of a frozen dessert shop. Customers walk in with orders for ice cream, milkshakes, slushies and other cold treats, and it's your job to make each one exactly the way they asked. It's a game about getting orders right and keeping the line moving, in the style of the classic restaurant games.",
+      "howto": "Take a customer's order, then make their treat step by step. Every order is a little different, so pay attention to what each customer asked for before you start building it. Finish the order and serve it to the customer.",
+      "controls": "use your arrow key to select and click buttons on screen to select your frozen treats and get them to your customer.",
+      "modes": "single player",
+      "tips": "Read the whole order before you start. It's easier than fixing a mistake halfway through. Get the steps in the right order every time, and you'll get faster without trying.",
+      "story": "I grew up playing restaurant games where you take orders and make food, and I wanted one of my own. Making it a frozen dessert shop gave me a lot to work with: ice cream, milkshakes, slushies and more, each with its own way to make it.",
+      "updates": "First release"
     },
     {
       "id": "rjs-nutty-adventure",
@@ -581,5 +588,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:47:12.806Z"
+  "updated": "2026-12-07T17:50:15.800Z"
 }
