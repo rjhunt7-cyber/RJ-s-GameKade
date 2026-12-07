@@ -262,7 +262,13 @@
         "arcade",
         "1p"
       ],
-      "description": "Grave Rush is the first ever game added to the gamekade. it is a simple arcade game where you try to survive as many rounds of zombie waves as you can, throughout the rounds you can upgrade weapons, pick up new weapons, use perks and every round you must refill your ammo, but be careful with your shots, you get enough ammo to kill as many zombies that spawn, no more, no less."
+      "description": "Grave Rush is the first ever game added to the gamekade. it is a simple arcade game where you try to survive as many rounds of zombie waves as you can, throughout the rounds you can upgrade weapons, pick up new weapons, use perks and every round you must refill your ammo, but be careful with your shots, you get enough ammo to kill as many zombies that spawn, no more, no less.",
+      "about": "Grave Rush is a 2D arcade zombie survival game. The zombies come at you round after round, and your job is to fight them off and survive as long as you can. Your stats and the current round are always on screen, in an arcade-style display. It's the original game that the 3D version on the Gamekade is based on.",
+      "howto": "Each round brings in more zombies. Take them out and survive to the next round. Keep an eye on your stats, because they tell you how you're holding up.",
+      "controls": "aim by using your mouse to hover over the zombies then right click to fire, some guns are automatic so all you have to do is hold down the right click instead of spam click like with the pistol.",
+      "modes": "single player",
+      "tips": "Keep moving. Standing still lets the zombies surround you. Watch your stats between rounds.",
+      "story": "Grave Rush is one of my own original games. It's where my zombie games started, and later I remade it in 3D with co-op. The 2D version stays up for anyone who likes the arcade original."
     },
     {
       "id": "grave-rush-3d",
@@ -742,5 +748,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:35:51.689Z"
+  "updated": "2026-12-07T18:41:57.712Z"
 }
