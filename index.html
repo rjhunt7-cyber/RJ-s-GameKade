@@ -1524,6 +1524,7 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
 .owner .post-list { list-style: none; margin: 0 0 14px; padding: 0; }
 .owner .post-list li { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 2px dashed rgba(168, 232, 72, .25); }
 </style>
+<!--ADS-HEAD-START--><!--ADS-HEAD-END-->
 </head>
 <body>
 <script>(function () {
@@ -3119,6 +3120,7 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
       }
       if (a.loaded || !slot.getClientRects().length) return;
       a.loaded = true;
+      if (!headDone && document.querySelector('script[src*="adsbygoogle.js"]')) headDone = true;   // already written into the page
       if (!headDone && cfg.headCode && String(cfg.headCode).trim()) { headDone = true; runCode(document.head, String(cfg.headCode)); }
       runCode(a.unit, a.code);
       setTimeout(function () {
@@ -3449,7 +3451,8 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
     ['controls', 'Controls', 'One control per line, for example:\nArrow keys: move\nSpace: jump'],
     ['modes', 'Game modes', 'Single player, bots, two players on one keyboard, online room codes, difficulty levels\u2026 what does each one do?'],
     ['tips', 'Tips and tricks', 'One tip per line. What would you tell a friend trying it for the first time?'],
-    ['story', 'Behind the game', 'Why did you make it? What inspired it? What are you planning to add next?']
+    ['story', 'Behind the game', 'Why did you make it? What inspired it? What are you planning to add next?'],
+    ['updates', 'Updates and changelog', 'One update per line, newest first, for example:\nDecember 2026: added a night mode\nNovember 2026: first release']
   ];
   var PAGE_MIN = 250;                                      // under this, a game page stays out of Google and the sitemap
   function wordsIn(t) { return (String(t || '').trim().match(/\S+/g) || []).length; }
@@ -3465,6 +3468,21 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
     return '<footer class="footer"><p>RJ\u2019s Gamekade. No accounts, no sign-ups, just games.</p><nav class="footer__links" aria-label="Site pages">' +
       '<a href="' + up + '">Games</a>' + (hasNews ? '<a href="' + up + 'news/">Devlog</a>' : '') + '<a href="' + up + 'about.html">About</a><a href="' + up + 'contact.html">Contact</a><a href="' + up + 'privacy.html">Privacy Policy</a><a href="' + up + 'terms.html">Terms of Use</a></nav></footer>\n';
   }
+  var POST_MIN = 300;                                      // devlog posts under this stay out of Google and the sitemap
+  function postReady(p) { return wordsIn(p.body) >= POST_MIN; }
+  var AD_HEAD = '';                                        // the AdSense tags, built from the code saved on the owner page
+  function adHeadFrom(code) {
+    var m = /ca-pub-\d{10,20}/.exec(String(code || ''));
+    if (!m) return '';
+    return '<meta name="google-adsense-account" content="' + m[0] + '">\n' +
+      '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + m[0] + '" crossorigin="anonymous"><' + '/script>\n';
+  }
+  async function loadAdHead() {
+    var f = await getFile('ads.json'), code = '';
+    if (f && !Array.isArray(f) && f.content) { try { var d = JSON.parse(b64ToText(f.content)); code = d && d.enabled !== false ? d.headCode : ''; } catch (e) { /* no ads yet */ } }
+    AD_HEAD = adHeadFrom(code);
+    return AD_HEAD;
+  }
   function pageShell(o) {                                  // o: title, desc, path, up, body, noindex, image, hasNews, label
     var base = siteBase();
     var icons = Array.prototype.map.call(document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]'), function (l) { return l.outerHTML.replace(/href="(?!https?:|data:|\/)/, 'href="' + o.up); }).join('\n');
@@ -3476,7 +3494,7 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
       '<link rel="canonical" href="' + esc(base + o.path) + '">\n' +
       '<meta property="og:type" content="website">\n<meta property="og:title" content="' + esc(o.title) + '">\n<meta property="og:description" content="' + esc(desc) + '">\n' +
       (o.image ? '<meta property="og:image" content="' + esc(base + o.image) + '">\n' : '') +
-      '<meta name="theme-color" content="#081810">\n' + icons + '\n<link rel="stylesheet" href="' + o.up + 'site.css">\n</head>\n<body class="gamepage">\n' +
+      '<meta name="theme-color" content="#081810">\n' + icons + '\n<link rel="stylesheet" href="' + o.up + 'site.css">\n' + (o.noindex ? '' : AD_HEAD) + '</head>\n<body class="gamepage">\n' +
       '<header class="topbar"><a class="btn px btn--quiet" href="' + o.up + '">All games</a><span class="topbar__title">' + esc(o.label) + '</span>' +
       '<a class="topbar__brand" href="' + o.up + '" aria-label="RJ\u2019s Gamekade home">' + head + '<span>RJ\u2019s Gamekade</span></a></header>\n' +
       '<main class="gp">\n' + o.body + '</main>\n' + footerHTML(o.up, o.hasNews) + '</body>\n</html>\n';
@@ -3488,7 +3506,7 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
     var sections = PAGE_PARTS.map(function (pp) {
       var t = String(g[pp[0]] || '').trim();
       if (!t) return '';
-      return '<section class="gp__sec"><h2>' + esc(pp[1]) + '</h2>' + (pp[0] === 'controls' || pp[0] === 'tips' ? linesHTML(t) : paraHTML(t)) + '</section>\n';
+      return '<section class="gp__sec"><h2>' + esc(pp[1]) + '</h2>' + (pp[0] === 'controls' || pp[0] === 'tips' || pp[0] === 'updates' ? linesHTML(t) : paraHTML(t)) + '</section>\n';
     }).join('');
     // related games: share the most categories, ready pages first
     var mine = G.catsOf(g), rel = (all || []).filter(function (o) { return o.id !== g.id; }).map(function (o) {
@@ -3515,7 +3533,7 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
     var body = '<nav class="gp__crumbs" aria-label="Breadcrumb"><a href="' + up + '">RJ\u2019s Gamekade</a> \u203a <a href="../">Devlog</a> \u203a <span>' + esc(p.title) + '</span></nav>\n' +
       '<article class="gp__body gp__post px">\n<h1>' + esc(p.title) + '</h1>\n<p class="gp__cats">' + esc(niceDate(p.date)) + '</p>\n' + paraHTML(p.body) + '</article>\n' +
       (others.length ? '<section class="gp__more"><h2>More from the devlog</h2><ul>' + others.map(function (o) { return '<li><a href="../' + o.slug + '/">' + esc(o.title) + '</a> \u2014 ' + esc(niceDate(o.date)) + '</li>'; }).join('') + '</ul></section>\n' : '');
-    return pageShell({ title: p.title + ' | RJ\u2019s Gamekade devlog', label: 'Devlog', desc: p.body, path: 'news/' + p.slug + '/', up: up, body: body, hasNews: true });
+    return pageShell({ title: p.title + ' | RJ\u2019s Gamekade devlog', label: 'Devlog', desc: p.body, path: 'news/' + p.slug + '/', up: up, body: body, hasNews: true, noindex: !postReady(p) });
   }
   function newsIndexHTML(posts) {
     var up = '../';
@@ -3566,6 +3584,8 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
     var html = b64ToText(f.content), a = html.indexOf(CAT_START), b = html.indexOf(CAT_END);
     if (a < 0 || b < a) throw new Error('The index.html on GitHub is an older version without the Google copy. Upload the new index.html, then click \u201cUpdate pages for Google\u201d.');
     var next = html.slice(0, a + CAT_START.length) + catalogHTML(list) + html.slice(b);
+    var ha = next.indexOf('<!--' + 'ADS-HEAD-START-->'), hb = next.indexOf('<!--' + 'ADS-HEAD-END-->');
+    if (ha >= 0 && hb > ha) next = next.slice(0, ha + ('<!--' + 'ADS-HEAD-START-->').length) + (await loadAdHead()) + next.slice(hb);
     var ia = next.indexOf(INTRO_START), ib = next.indexOf(INTRO_END), intro = introHTML(site && site.welcome, posts);
     if (ia >= 0 && ib > ia && intro) next = next.slice(0, ia + INTRO_START.length) + intro + next.slice(ib);
     if (next !== html) await putFile('index.html', textToB64(next), 'Update the game list copy for Google');
@@ -3573,12 +3593,13 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
   function sitemapXML(list, posts) {
     var base = siteBase(), urls = ['', 'about.html', 'contact.html', 'privacy.html', 'terms.html']
       .concat(list.filter(pageReady).map(function (g) { return 'game/' + encodeURIComponent(g.id) + '/'; }))   // only pages with enough writing
-      .concat((posts || []).length ? ['news/'].concat(posts.map(function (p) { return 'news/' + p.slug + '/'; })) : []);
+      .concat((posts || []).some(postReady) ? ['news/'].concat(posts.filter(postReady).map(function (p) { return 'news/' + p.slug + '/'; })) : []);
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       urls.map(function (u) { return '  <url><loc>' + escXml(base + u) + '</loc></url>'; }).join('\n') + '\n</urlset>\n';
   }
   async function publishSite(before, after, everything) {
     var old = {}, now = {}, posts = await readPosts(), site = await readSite(), hasNews = posts.length > 0;
+    await loadAdHead();
     (before || []).forEach(function (g) { old[g.id] = JSON.stringify(g); });
     if (everything || !(await getFile('site.css'))) await putIfChanged('site.css', siteCSS(), 'Update the shared page style');
     for (var i = 0; i < after.length; i++) {
@@ -4138,13 +4159,13 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
     });
     // devlog
     function renderPosts(posts) {
-      $('o-posts').innerHTML = posts.length ? posts.map(function (p) { return '<li><span><a href="news/' + p.slug + '/" target="_blank" rel="noopener">' + esc(p.title) + '</a> \u2014 ' + esc(niceDate(p.date)) + ' (' + wordsIn(p.body) + ' words)</span><button class="btn px btn--small btn--danger" type="button" data-post-del="' + esc(p.slug) + '">Delete</button></li>'; }).join('') : '<li>No posts yet.</li>';
+      $('o-posts').innerHTML = posts.length ? posts.map(function (p) { return '<li><span><a href="news/' + p.slug + '/" target="_blank" rel="noopener">' + esc(p.title) + '</a> \u2014 ' + esc(niceDate(p.date)) + ' (' + wordsIn(p.body) + ' words' + (postReady(p) ? '' : ', hidden from Google until ' + POST_MIN) + ')</span><button class="btn px btn--small btn--danger" type="button" data-post-del="' + esc(p.slug) + '">Delete</button></li>'; }).join('') : '<li>No posts yet.</li>';
     }
     readPosts().then(renderPosts).catch(function () { $('o-posts').innerHTML = '<li>Couldn\u2019t load posts yet.</li>'; });
     $('o-post-add').addEventListener('click', function () {
       var msg = $('o-post-msg'), title = $('o-post-title').value.trim(), body = $('o-post-body').value.trim();
       if (!title) { say(msg, 'Give the post a title.', true); return; }
-      if (wordsIn(body) < 150) { say(msg, 'Write at least 150 words, so the post is worth reading (and Google counts it).', true); return; }
+      if (wordsIn(body) < 150) { say(msg, 'Write at least 150 words, so the post is worth reading.', true); return; }
       work(msg, async function () {
         say(msg, 'Publishing\u2026');
         var now = new Date(), date = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
@@ -4183,7 +4204,7 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
       if (!e.target.matches) return;
       if (e.target.matches('textarea[data-desc]')) countWords(e.target);
       if (e.target.matches('textarea[data-part], textarea[data-k=description]')) { var li = e.target.closest('.owner-game'); if (li) meterFor(li); }
-      if (e.target.matches('#o-post-body')) { var n = wordsIn(e.target.value); $('o-post-count').textContent = n + ' words' + (n < 150 ? '. Aim for 150 or more so the post is worth reading.' : '.'); }
+      if (e.target.matches('#o-post-body')) { var n = wordsIn(e.target.value); $('o-post-count').textContent = n + ' words' + (n < POST_MIN ? '. Posts under ' + POST_MIN + ' words stay hidden from Google until you make them longer.' : '. Ready for Google.'); }
     }); }
 
     // privacy policy contact
@@ -4235,7 +4256,10 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
         root.querySelectorAll('[data-ad]').forEach(function (t) { cfg.slots[t.getAttribute('data-ad')] = { code: t.value.trim() }; });
         say(msg, 'Saving…');
         await putFile('ads.json', textToB64(JSON.stringify(cfg, null, 2) + '\n'), 'Update ads');
-        say(msg, 'Ads saved. They show on the live site in about a minute (reload the page to see them).');
+        say(msg, 'Writing the AdSense code into your pages\u2026');
+        var list = (await readList()).games;
+        await publishSite(list, list, false);
+        say(msg, 'Ads saved and written into your pages. They show on the live site in about a minute (reload the page to see them).');
       });
     });
   }
