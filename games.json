@@ -52,7 +52,14 @@
         "1p"
       ],
       "thumbnail": "games/a-pets-9-to-5.jpg?v=mvv8fb6j",
-      "description": "A pets 9 to 5 is a collection of mini games that emulate what different animals jobs are at a farm house, you have the options to play as a dog, cat, snake, bunny, owl or parrot each with their own chores and tasks. this game is a great way to pass time and see how high your score can get!!!"
+      "description": "A pets 9 to 5 is a collection of mini games that emulate what different animals jobs are at a farm house, you have the options to play as a dog, cat, snake, bunny, owl or parrot each with their own chores and tasks. this game is a great way to pass time and see how high your score can get!!!",
+      "about": "A Pet's 9 to 5 imagines that every pet in a farmhouse has a job, and you get to do them all. Play as a dog, a cat, a bunny, a snake or a bird, and each one has its own mini games based on where that pet would be in the house and what it would do there. It's drawn in a 16-bit style, with detailed pixel art backgrounds for every room and every mini game.",
+      "howto": "Pick a pet and take on its job. The cat hunts mice around the house for its owner. The dog guards the house at night from robbers, barks at squirrels and protects the livestock. The snake slithers through mouse holes and tunnels inside the walls, like a maze, catching mice and bugs. The bunny gets a hopping game, the owl gets a flying game, and the parrot gets a talking game: type the word the human says before time runs out, so the parrot can say it back.",
+      "controls": "wasd is the main controls for movement, but controls are different for each mini game.",
+      "modes": "A different set of mini games for each pet.",
+      "tips": "Try every pet. Each one plays completely differently. In the parrot's talking game, look at the word before you start typing, then type it in one go. In the snake's tunnels, plan your route through the maze so you don't double back.",
+      "story": "I wanted a game that felt cozy and funny at the same time. Pets already act like they have jobs, so I thought, what if they really did? Putting it in a farmhouse gave every pet a place to work, from the barn to the walls of the house.",
+      "updates": "First release"
     },
     {
       "id": "aces-arcade",
@@ -588,5 +595,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:50:15.800Z"
+  "updated": "2026-12-07T17:53:48.481Z"
 }
