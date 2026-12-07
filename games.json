@@ -344,7 +344,14 @@
         "2p"
       ],
       "thumbnail": "games/rj-s-8-bit-pool.jpg?v=mvtyqvyp",
-      "description": "This is a standard port of pool made in the 8 bit style, play against your friends or bots and relax with some good old fashioned pool."
+      "description": "This is a standard port of pool made in the 8 bit style, play against your friends or bots and relax with some good old fashioned pool. click the power bar and try to use the exact amount of force to make the best shots. now have fun in 8-bit pool!",
+      "about": "RJ's 8-Bit Pool is a top-down pool game in the 8-bit style of the rest of the series. You get more than one pool table to play on and a choice of cue sticks, and the balls bounce off the rails and each other with real ricochet physics. It's made for quick matches against the computer or a friend online.",
+      "howto": "Line up your shot, set your power, and hit the cue ball into the others to sink them into the pockets. Watch the angles: the balls bounce off the cushions, so a shot that goes off the rail can be the best way to reach a ball that's blocked. [Add the rules your version uses, for example who breaks, solids and stripes, and the 8-ball",
+      "controls": "aim with your mouse and line up your shot then click the power but for charge up!",
+      "modes": "Vs bot: play against the computer. Online: play a friend by sharing a room code.",
+      "tips": "Don't hit every shot at full power. Softer shots are easier to control. Think one shot ahead: try to leave the cue ball where your next shot will be easy. Use the rails. A bank shot can get around a ball that's in the way. Try different cue sticks and tables to find the setup you like best.",
+      "story": "I wanted pool in my 8-bit series, but I didn't want it to feel like a flat, boring clone. The physics were the part I cared about most. The balls had to bounce and ricochet the way they do on a real table, or the game wouldn't be fun. Adding different tables and cue sticks gave it more variety.",
+      "updates": "First release"
     },
     {
       "id": "rj-s-8bit-4-in-a-row",
@@ -546,5 +553,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:29:43.866Z"
+  "updated": "2026-12-07T17:32:18.598Z"
 }
