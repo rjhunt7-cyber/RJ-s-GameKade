@@ -354,7 +354,14 @@
         "arcade",
         "2p"
       ],
-      "description": "meme fighter is a collection of all your favorite brain rot memes thrown into a giant combat tournament, select anyone in the selection screen and give all those characters a good brawl. learn combos and special moves to finish them off once you have drained their health bar to zero."
+      "description": "meme fighter is a collection of all your favorite brain rot memes thrown into a giant combat tournament, select anyone in the selection screen and give all those characters a good brawl. learn combos and special moves to finish them off once you have drained their health bar to zero.",
+      "about": "Meme Fighter is a one-on-one fighting game starring at least 20 of the internet's favorite \"brainrot\" characters, all original and not copyrighted. The look is inspired by the 16-bit arcade fighters of the early 90s that used digitized photos of real actors in costume.",
+      "howto": "Pick your fighter and battle another one on one. Use your attacks to knock out your opponent. you can select tournament mode or online vs mode.",
+      "controls": "Attacks are on the mouse buttons, with the keyboard for movement. Every control can be remapped.",
+      "modes": "Online multiplayer with a room code. single player tournament mode.",
+      "tips": "Try different characters to find your favorite. Don't just mash buttons. Wait for an opening. Remap the controls if the defaults don't feel right on your keyboard. check the game controls list and try to use move combinations to pull off finishers at the end of each round.",
+      "story": "I wanted a fighting game with characters people already know and laugh about online, done in the style of the old digitized arcade fighters. Mixing internet humor with that serious 90s look is what makes it funny. in my younger years i was obsessed with Mortal Kombat, so making my own fighting game was a must.",
+      "updates": "First release"
     },
     {
       "id": "monolith-dominion",
@@ -679,5 +686,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:18:12.339Z"
+  "updated": "2026-12-07T18:21:52.122Z"
 }
