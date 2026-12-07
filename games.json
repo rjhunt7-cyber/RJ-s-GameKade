@@ -625,7 +625,14 @@
         "party",
         "multi"
       ],
-      "description": "Rowdy links is a golf game where you and your friends can play on large golf courses or mini golf courses, you ride around on golf carts and drink special \"beverages\" and inhale special \"rolls\" to have enhanced golf skills and bring your skill level up to par. work your way through each course and make sure to not get to rowdy or the golf police won't be happy."
+      "description": "Rowdy links is a golf game where you and your friends can play on large golf courses or mini golf courses, you ride around on golf carts and drink special \"beverages\" and inhale special \"rolls\" to have enhanced golf skills and bring your skill level up to par. work your way through each course and make sure to not get to rowdy or the golf police won't be happy.",
+      "about": "RJ's Rowdy Links is a 3D golf game where you play as a golfer walking the course, not as the ball. You have to find your ball and hit it from wherever it landed, and the game keeps track of everyone's strokes and score. Every game picks holes at random from about 30 maps, so no two rounds are the same. Hop into a golf cart to get around faster, either alone or with a friend.",
+      "howto": "Walk up to your ball, line up your shot, and set the power with the power bar by dragging the slider box. Then hit, find where your ball landed, and do it again until it's in the hole. Fewest strokes wins.",
+      "controls": "Drag the box on the power bar: set your shot's power",
+      "modes": "Golf or mini golf. Play solo, with bots, or with up to 4 friends using a room code.",
+      "tips": "Don't always swing at full power. Short, controlled shots land closer to the hole. Take the golf cart on big courses. Walking to your ball takes time. Switch to first-person view to line up tricky shots. Watch where your ball lands, so you don't lose it.",
+      "story": "I wanted a golf game that felt more like hanging out with friends than a serious sport. Playing as the golfer, driving carts around and hunting for your ball makes every round a little chaotic and a lot of fun.",
+      "updates": "Update: more detailed maps and textures, and more natural walking Update: power bar with a slider and a first- and third-person view toggle First release"
     },
     {
       "id": "sparrows-ward",
@@ -658,5 +665,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:10:01.099Z"
+  "updated": "2026-12-07T18:11:01.937Z"
 }
