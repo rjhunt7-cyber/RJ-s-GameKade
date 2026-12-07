@@ -703,7 +703,14 @@
         "arcade",
         "1p"
       ],
-      "description": "Sparrows ward is a adventure game with that classic arcade style, you go around as a knight whos pesent girlfriend has been captured. sparrow finds a series of weapons, uses his combat skills and goes on a quest to bring his love back to where she belongs, but their is an evil villain at the center of it all....."
+      "description": "Sparrows ward is a adventure game with that classic arcade style, you go around as a knight whos pesent girlfriend has been captured. sparrow finds a series of weapons, uses his combat skills and goes on a quest to bring his love back to where she belongs, but their is an evil villain at the center of it all.....",
+      "about": "Sparrow's Ward is a 16-bit action-adventure set in a dark fantasy world. You play a lone knight in silver armor, carrying a blue shield, whose face is never seen. He sets out to save a peasant girl he has fallen in love with. Explore villages and wild lands, take on quests, find helpful items, and fight many kinds of enemies, with over 30 music tracks for different areas.",
+      "howto": "Travel the world, talk to villagers, and take on quests. Collect items that help you on your quest, trade items for currency, and grow stronger as you go. Lore and cutscenes reveal more of the story as you explore.",
+      "controls": "Keys can be rebound, with control presets.",
+      "modes": "single player adventure",
+      "tips": "Talk to everyone in the villages. They have hints and quests. Use more than just your sword. There are other ways to fight. Trade items you don't need for currency.",
+      "story": "I love the classic top-down adventure games of the 16-bit era, and the epic fantasy stories that inspired so many of them. Sparrow's Ward is my own world with its own names and places, with a quiet hero whose face you never see and a dark mood.",
+      "updates": "Update: more detailed 16-bit art with a dark fantasy mood Update: more lore, cutscenes and village dialogue Update: more ways to fight, trading and currency, and character progression Update: rebindable keys with control presets First release"
     },
     {
       "id": "toad-room-server",
@@ -721,5 +728,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:31:28.204Z"
+  "updated": "2026-12-07T18:32:43.491Z"
 }
