@@ -456,7 +456,14 @@
         "multi"
       ],
       "thumbnail": "games/rjs-8-bit-worm.jpg?v=mvv2r21a",
-      "description": "snake. if you have played snake or games like it. then you have played worm. accept our take is multiplayer and has a few surprises."
+      "description": "its like snake. if you have played snake or games like it. then you have played worm. accept our take is multiplayer and has a few surprises. play as a worm eating apples to grow, grow as much as you can without running into a wall, or without running into himself.",
+      "about": "RJ's 8 Bit Worm is my own 8-bit take on the classic snake game. You steer a hungry worm around the screen, eat to grow longer, and try not to run into anything, including your own tail. It's drawn to match the rest of my 8-bit series, and it's one of the quickest games on the Gamekade to pick up.",
+      "howto": "Your worm keeps moving on its own, and you choose which way it turns. Steer it to the food to eat it. Every time it eats, the worm gets longer, which makes the screen more crowded. The game ends when your worm runs into something. Try to beat your best score. ending the game will happen if you hit the walls, or your own tail.",
+      "controls": "WASD to control on a 2d screen. move up down left or right",
+      "modes": "multiplayer/single player",
+      "tips": "Stay away from the edges. They leave you fewer places to turn. As your worm gets longer, move in big loops so your tail has room to follow. Plan the path to the next food before you turn, not after. Don't rush. A short, careful path beats a fast one that traps you.",
+      "story": "The snake game is one of the first video games a lot of people ever played, so I wanted my own version on the Gamekade. I made it a worm to fit the RJ world, and gave it a cover that matches the rest of my 8-bit series.",
+      "updates": "First release"
     },
     {
       "id": "rjs-bot-cage-combat",
@@ -553,5 +560,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:32:18.598Z"
+  "updated": "2026-12-07T17:36:48.939Z"
 }
