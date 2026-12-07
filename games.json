@@ -14,7 +14,14 @@
         "classic",
         "2p"
       ],
-      "description": "8 bit chess is your everyday online chess game made in the 8 bit art-style. Play against your friends or bots and enjoy your favorite game anytime you have access to a browser. multiplayer with friends works via local hosting and joining your friends hosted game with a room code."
+      "description": "8 bit chess is your everyday online chess game made in the 8 bit art-style. Play against your friends or bots and enjoy your favorite game anytime you have access to a browser. multiplayer with friends works via local hosting and joining your friends hosted game with a room code.",
+      "about": "8 Bit Chess is my own version of chess, drawn in the 8-bit pixel art style of the rest of my 8-bit series. It's the same game people have played for centuries: two armies of sixteen pieces each, and the first player to trap the other side's king wins. The board and pieces are redrawn to look like they belong on an old console.",
+      "howto": "White moves first, and players take turns moving one piece at a time. Each piece moves its own way. Pawns move forward one square, or two on their first move, and capture diagonally. Knights jump in an L shape. Bishops move diagonally, rooks move in straight lines, and the queen moves any direction as far as she wants. The king moves one square in any direction. Capture a piece by moving onto its square. When a king is attacked, it's in check, and the player has to get out of check. If they can't, it's checkmate and the game is over.",
+      "controls": "cursor to click on pieces.",
+      "modes": "multiplayer, cpu",
+      "tips": "Control the center of the board early. Pieces in the middle can reach more squares. Get your knights and bishops out before you move the same piece twice. Keep your king safe behind a wall of pawns. Before every move, check whether your opponent can capture one of your pieces for free. Don't bring your queen out too early, or she'll get chased around the board.",
+      "story": "Chess was one of the first games I added to my 8-bit series. I wanted a version that looked like it came from an old console but still played like real chess, so anyone could sit down and play a game.",
+      "updates": "First release"
     },
     {
       "id": "8-bit-tag",
@@ -749,5 +756,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:42:38.865Z"
+  "updated": "2026-12-07T18:44:17.384Z"
 }
