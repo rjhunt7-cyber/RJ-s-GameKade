@@ -189,7 +189,14 @@
         "multi"
       ],
       "thumbnail": "games/dead-chamber.jpg?v=mvwmuqjl",
-      "description": "Dead chamber is a part of the Dead series, it is a gun game that you can play with either friends or bots. you run around all kinds of maps available and select any gun out of shot guns, smgs, rifles and AR's not to mention of course snipers, whichever one you pick doesn't matter, all that matters is how good you are at using them to get the highest score on the score board. if you get bored their is also a campaign that you can play alone or with a friend also via room code."
+      "description": "Dead chamber is a part of the Dead series, it is a gun game that you can play with either friends or bots. you run around all kinds of maps available and select any gun out of shot guns, smgs, rifles and AR's not to mention of course snipers, whichever one you pick doesn't matter, all that matters is how good you are at using them to get the highest score on the score board. if you get bored their is also a campaign that you can play alone or with a friend also via room code.",
+      "about": "Dead Chamber is the next game in my Dead series, built on Dead Scope. It keeps the same movement and shooting, and all of the Dead Scope maps are included, then adds a lot more. There are 30 new weapons across SMGs, shotguns, assault rifles, rifles and melee, new game modes, and a war campaign set in an alternate world inspired by the Vietnam War and the Cold War. The campaign has its own maps based on that era, and vehicles to drive.",
+      "howto": "Pick a mode and fight. In the campaign, work through missions in war-torn places, including chase scenes where you'll have to drive. In the competitive modes, team up and outplay the other side.",
+      "controls": "wasd, shift, control, right click and left click",
+      "modes": "War campaign, which you can play with others. Capture the flag. [Add the name you gave the team deathmatch mode] All the original Dead Scope modes and maps.",
+      "tips": "Try every weapon type. Each class fits a different play style. In capture the flag, someone always needs to stay back and defend. Use the vehicles in the campaign. Some chases can't be done on foot.",
+      "story": "Dead Scope is one of my favorite games I've made, so I used it as the base for something bigger. Dead Chamber keeps everything that worked, the movement, the guns and the maps, and turns it into a full war game with its own campaign, vehicles and modes.",
+      "updates": "Update: the menu has its own look, separate from Dead Scope Update: character skins face the camera on the skin select screen First release"
     },
     {
       "id": "dead-scope",
@@ -637,5 +644,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:04:53.798Z"
+  "updated": "2026-12-07T18:06:22.151Z"
 }
