@@ -137,7 +137,7 @@
       "thumbnail": "games/belfry-bat.jpg?v=mvv2yhkm",
       "description": "Belfry Bat is a stamina based game where the player must keep the bat in the middle of the screen, the bat will constantly fall and if it falls to far before hitting space and flapping upward then it shall hit an obstacle or the ground. the game keeps a score of how far you make it each time, always try to beat your personal best!",
       "about": "Belfry Bat is a one-button flying game with a spooky twist. You're a little bat flapping through a gothic bell tower, dodging stone obstacles. The 8-bit art is inspired by classic castle games, with dark colors and a haunted mood.",
-      "howto": "The bat falls on its own, so flap to keep it in the air. Fly through the gaps in the stone without touching anything, and see how far you can get.",
+      "howto": "The bat falls on its own, so flap to keep it in the air. Fly through the gaps in the stone without touching anything, and see how far you can get, avoid the spikes and castle parts to make sure you can still fly.",
       "controls": "Space bar: flap Mouse click: flap",
       "modes": "single player",
       "tips": "Tap, don't hold. Small, steady flaps are easier to control than big ones. Stay near the middle of each gap, not the edges. Find a rhythm. Most runs end when you panic and flap too fast. Look at the next gap as soon as you clear the one in front of you.",
@@ -616,5 +616,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:58:53.656Z"
+  "updated": "2026-12-07T17:59:40.106Z"
 }
