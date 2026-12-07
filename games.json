@@ -463,7 +463,14 @@
         "arcade",
         "multi"
       ],
-      "description": "classic racing game where you and a bunch of cpu's duke it out on the race track, you can invite friends and play in cup tournaments. race together and get 3 laps as quick as possible, use your toon boost and power ups to gain the lead and prove victorious."
+      "description": "classic racing game where you and a bunch of cpu's duke it out on the race track, you can invite friends and play in cup tournaments. race together and get 3 laps as quick as possible, use your toon boost and power ups to gain the lead and prove victorious.",
+      "about": "RJ's Rubber Hose Rally is a 2D kart-style racing game drawn to look like cartoons from the 1930s and 1940s, with hand-drawn art and old-timey animation. There are about 30 original characters, each one an animal with its own style, personality and idle animation. The tracks are inspired by the settings of old cartoons, like a dusty desert and the inside of a house. Want the full vintage look? Switch the whole game to black and white with the toggle at the bottom right of the start menu.",
+      "howto": "Pick a character and race against the computer or your friends. Races are grouped into four cups of ten tracks each, 40 tracks in all. A cup works like a tournament: after each race you see where you placed, press next, and the next race starts. Finish in first place for the first time to unlock Steamboat Willie as a playable character.",
+      "controls": "Made for keyboard and mouse, and every control can be rebound. A mobile controls mode can be turned on for phones and tablets.",
+      "modes": "Cup races against computer racers. Online multiplayer: join a friend's game with a room code.",
+      "tips": "Learn each track's corners before you race for first place. Your first win unlocks Steamboat Willie, so play a cup early. Try black-and-white mode for the true 1930s look. Rebind the controls until they feel natural for you.",
+      "story": "I love the look of cartoons from the 1930s and 1940s, the rubber-hose arms and hand-drawn movement, and I wanted to race in that world. Every character is original, and each one got its own head shape, personality and idle animation, so they feel like real old cartoon stars.",
+      "updates": "Update: renamed to RJ's Rubber Hose Rally Update: hand-drawn art style and smoother, many-frame animation First release"
     },
     {
       "id": "rjs-8-bit-hungry-howlers",
@@ -623,5 +630,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:01:44.649Z"
+  "updated": "2026-12-07T18:03:10.484Z"
 }
