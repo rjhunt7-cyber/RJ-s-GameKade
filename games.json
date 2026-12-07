@@ -203,7 +203,14 @@
         "fps",
         "multi"
       ],
-      "description": "Dead scope is a part of the dead series, it is the first game in this series and features all kinds of maps with snipers only!! if you wanna work on your scoping without the hassle of other guns, jump in and see who is the best marksman between you and your friends. if you have no friends, their are also bots!"
+      "description": "Dead scope is a part of the dead series, it is the first game in this series and features all kinds of maps with snipers only!! if you wanna work on your scoping without the hassle of other guns, jump in and see who is the best marksman between you and your friends. if you have no friends, their are also bots!",
+      "about": "Dead Scope is a 3D first-person sniper shooter with a detailed retro look. Every player has a sniper rifle and a melee weapon, and a body shot takes two hits, so patience and aim matter more than speed. The maps include war zones, small towns, restaurants and drive-in theaters, with plenty of spots to hide and watch. Movement is fast and smooth, including slides.",
+      "howto": "Find a good position, scan the map through your scope, and take out the other players before they find you. Each round has one rare grenade pickup somewhere on the map. When you're knocked out, a kill-cam shows how it happened, and you can spectate the match. String together kills for killstreaks.",
+      "controls": "wasd, right click and left click, control, and shift",
+      "modes": "Free-for-all. Team sniper battles: 1v1, 2v2 and 3v3. Host a lobby and share the join code, or join a random public room. The host starts the match and can fill empty spots with bots. Proximity voice chat lets you talk to players near you, with your browser asking for microphone access first.",
+      "tips": "Stay still in a good spot. Moving makes you easier to see. After a shot, move to a new position before someone traces you. Grab the grenade pickup if it's close, but don't risk your life for it. Use the kill-cam to learn where the good sniping spots are. Lower the settings if the game runs slowly. Every setting can be adjusted.",
+      "story": "Dead Scope started as a sniper game I wanted to play with friends. I wanted it to look detailed but retro, like the open-world games of the early 2000s, and to feel smooth to move around in. It's still one of my favorite games I've made, and it became the base for Dead Chamber.",
+      "updates": "Update: team sniper modes (1v1, 2v2, 3v3) alongside free-for-all Update: more maps, more realistic player and gun models, and smoother reloads Update: lobbies where the host shares a join code and can add bots First release"
     },
     {
       "id": "ghost-road",
@@ -630,5 +637,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:03:10.484Z"
+  "updated": "2026-12-07T18:04:53.798Z"
 }
