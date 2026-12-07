@@ -391,7 +391,14 @@
         "arcade",
         "1p"
       ],
-      "description": "Monsters vs Androids is a mobile or computer game where you must use your monster characters to defend your selected map from androids, the androids come in waves and each monster has a different power to help defend yourself from letting the androids through. The androids themselves has their own abilities that will be an issue unless the player is capable to adapt. make sure to watch out for the boss androids."
+      "description": "Monsters vs Androids is a mobile or computer game where you must use your monster characters to defend your selected map from androids, the androids come in waves and each monster has a different power to help defend yourself from letting the androids through. The androids themselves has their own abilities that will be an issue unless the player is capable to adapt. make sure to watch out for the boss androids.",
+      "about": "Monsters vs Androids is a tower defense game with a twist: the defenders are monsters and the invaders are androids. Waves of androids march down the path, and you place monster towers along the way to stop them before they get through. It's drawn in a detailed 16-bit style.",
+      "howto": "Place your monsters along the path, then start the wave. Each monster attacks the androids that come in range. Stop every android before it reaches the end of the path. try to build a heavy attacking force throughout the entire path to make sure no android is left intact!",
+      "controls": "mouse cursor",
+      "modes": "single player",
+      "tips": "Put strong monsters where the path bends. Androids spend longer in range there. Try different monsters to see which works best on each part of the path. build a good opening fire team and closing fire team! use monster abilities like slowing androids down strategically, like use them in the beginning so all the androids are slow throughout the path.",
+      "story": "I wanted a tower defense game where the usual bad guys are the heroes. Monsters defending against androids flips the idea and gave me a lot of fun creatures to design.",
+      "updates": "First release"
     },
     {
       "id": "pantheon-clash",
@@ -686,5 +693,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:21:52.122Z"
+  "updated": "2026-12-07T18:25:01.198Z"
 }
