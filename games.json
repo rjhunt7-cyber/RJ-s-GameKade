@@ -239,7 +239,14 @@
         "horror",
         "multi"
       ],
-      "description": "Ghost road is a horror game that you can play with your friends and reach quotas together for your museum. in this game, the player is a ghost hunter who rides around in a black muscle car that rides from town to town busting ghosts, each of these towns has haunted relics to collect and bring back to the museum."
+      "description": "Ghost road is a horror game that you can play with your friends and reach quotas together for your museum. in this game, the player is a ghost hunter who rides around in a black muscle car that rides from town to town busting ghosts, each of these towns has haunted relics to collect and bring back to the museum.",
+      "about": "Ghost Road is a scary co-op ghost-hunting game for up to six friends. Your team lives in a cabin in the woods, with an old black sedan in the garage and a museum of cursed artifacts to fill. Every night, you drive out to a haunted ghost town, find artifacts, seal them in capsules, and bring them back to the car's trunk. Each town gets more and more haunted the longer you stay, and every day is harder than the last. There are over 30 kinds of entities, each with its own rules, so you'll have to learn how to survive them. This game is scary, with loud sounds and jumpscares.",
+      "howto": "Drive to a town and look for townspeople with \"!!!\" over their heads. Talk to them to find out what's going on, then search the town for artifacts. Seal each artifact in a capsule and carry it back to the trunk. You can't leave a town until you've found enough artifacts, and the count is shown at the top of the screen. At midnight, the night turns into a much harder nightmare mode, with bigger risks and bigger rewards. Meet the quota to keep the run going.",
+      "controls": "Made for keyboard and mouse. Scroll: switch to your quota tablet.",
+      "modes": "Play solo. Multiplayer: host a game and let friends join with a room code. Two difficulties: Normal and Scary. Proximity voice chat, with a push-to-talk option in the pause menu.",
+      "tips": "Stay together. Being alone in a ghost town is a bad idea. Learn each entity's rule. Some only move when you look away. Check the artifact count before you head back to the car. If you die, you're not out. Spectate and help your team in dead chat, and haunt your body every few minutes to talk to the living. Lower the graphics preset on slower laptops.",
+      "story": "I love co-op horror games where your friends are half the fun, and I wanted to make my own with a road-trip feel. The black sedan, the cabin in the woods and the artifact museum all came from wanting it to feel like a ghost-hunting TV show.",
+      "updates": "Update: midnight cutoff, after which the night turns into nightmare mode Update: quota tablet and quota shown in the corner of the screen Update: the car trunk now opens, and capsules are taken out and put back by hand First release"
     },
     {
       "id": "grave-rush",
@@ -651,5 +658,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:08:00.354Z"
+  "updated": "2026-12-07T18:10:01.099Z"
 }
