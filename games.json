@@ -731,9 +731,16 @@
         "arcade",
         "1p"
       ],
-      "description": "Toad Room Server is a classic arcade game, the player is a worm who works at a toad restaurant, ironic i know, the worm character has a gun that fires flies into the toads mouths, if prolonged for to long the frogs will grow hangry!!! and they will eat the next best thing.....YOU!!!"
+      "description": "Toad Room Server is a classic arcade game, the player is a worm who works at a toad restaurant, ironic i know, the worm character has a gun that fires flies into the toads mouths, if prolonged for to long the frogs will grow hangry!!! and they will eat the next best thing.....YOU!!!",
+      "about": "Toad Room Server is a 16-bit arcade shooter set on a pond. \"Server\" means a waiter, because your job is feeding the customers! You play a worm on a lily pad, armed with a fly gun. The screen is turned on its side: you slide up and down the left edge and shoot to the right, where the frogs and toads are waiting. Every one of them is hungry, and if you don't feed them, they come for you.",
+      "howto": "Shoot flies at the frogs and toads to feed them. Each one goes through four stages of hunger: normal, hungry, angry hungry and going to get you. At the last stage, it leaves its spot and roams the whole screen until you feed it a fly. If a frog catches you, it eats the worm, and the game over screen shows a full frog rubbing its belly. You have three lives.",
+      "controls": "Keyboard and mouse, with a touch-screen option in the settings menu.",
+      "modes": "Single player with a classic arcade-style menu.",
+      "tips": "Feed the hungriest frogs first. They're the closest to coming after you. Never let a frog reach the last stage if you can help it. If one does start roaming, it only takes one fly to calm it down, so aim carefully.",
+      "story": "I wanted to flip the classic space shooter on its side, literally. Turning the screen and making the enemies hungry frogs instead of aliens made it funny, and the name is a pun: you're the server at a restaurant for toads.",
+      "updates": "First release"
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:34:18.914Z"
+  "updated": "2026-12-07T18:35:51.689Z"
 }
