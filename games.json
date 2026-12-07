@@ -158,7 +158,14 @@
         "party",
         "multi"
       ],
-      "description": "Block party is a party game meant for a bunch of friends to hop on and avoid getting squashed by blocks from the sky, the blocks fall down and stack and the round ends when you reach the top, their are all kinds of little weapons around the map that spawn routinely that you can use against other players to keep everyone on their toes!!"
+      "description": "Block party is a party game meant for a bunch of friends to hop on and avoid getting squashed by blocks from the sky, the blocks fall down and stack and the round ends when you reach the top, their are all kinds of little weapons around the map that spawn routinely that you can use against other players to keep everyone on their toes!!",
+      "about": "Block Party is a climbing race where the floor keeps rising. Colorful blocks fall from the sky and lock together like a giant 3D puzzle, slowly filling the map. You have to climb on top of them to stay alive, without getting crushed by the next block. Reach the top before everyone else to win. The maps are ordinary places, like a public pool, a park, a skate park, an indoor gym and a beach, about 40 in all.",
+      "howto": "Blocks fall from above and stack up. Jump onto them and keep climbing, because the bottom fills in and blocks landing on you will crush you. Every block is a different shape, so plan your jumps. A bar at the top right of the screen shows your height compared to the goal at the top, and the time left. Survive a round and you move on to a new map where the blocks fall faster.",
+      "controls": "wasd, right click and left click, space bar",
+      "modes": "Versus multiplayer: up to 4 players in a room with a code. solo mode. Pickups make the climb harder for the other players. After each round, points go out: the last player standing gets all of them, or the survivors split them evenly.",
+      "tips": "Look up. Seeing where the next block will land is the best way to avoid getting crushed. Jump onto taller blocks early. Staying low is the fastest way to lose. Plan your path, because every block is a different shape. Use pickups at the right moment, when another player is about to make a big jump.",
+      "story": "I wanted to take the falling-block puzzle everyone knows and turn it into something you play from the inside. Instead of moving the blocks, you have to survive them. Putting it in normal places like a pool and a park makes it funny to watch the map slowly disappear under blocks.",
+      "updates": "First release"
     },
     {
       "id": "cob-and-dune",
@@ -644,5 +651,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:06:22.151Z"
+  "updated": "2026-12-07T18:08:00.354Z"
 }
