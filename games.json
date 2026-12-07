@@ -303,7 +303,14 @@
         "1p"
       ],
       "thumbnail": "games/hit-man-pie.jpg?v=mvu02qiy",
-      "description": "In Hit Man Pie, you play as Rocco the raccoon, your a hit man hired by RJ the squirl, each round you are given a list of the people to hit with your pie gun, you must aim in and move around the building tops for the best most clear shot, but hit the wrong person shame on you, hit enough you'll end up in the slammer."
+      "description": "In Hit Man Pie, you play as Rocco the raccoon, your a hit man hired by RJ the squirl, each round you are given a list of the people to hit with your pie gun, you must aim in and move around the building tops for the best most clear shot, but hit the wrong person shame on you, hit enough you'll end up in the slammer.",
+      "about": "Hit-Man Pie is a one-player aiming game with 16-bit art. You play a raccoon dressed as an old-time robber, in a striped shirt and a raccoon mask, armed with a pie gun. Faces pop up in the windows of a building, and your job is to pie only the ones on your hit list. The characters are animals from the RJ world, and the raccoon reacts to every shot with a mischievous grin, or a worried look when you pie the wrong face. There are at least 40 buildings based on real apartment and house styles, set against backdrops like a city skyline, a beach and a forest.",
+      "howto": "Check the hit list at the top right of the screen to see who you're after. Watch the windows, aim your pie gun, and hit only the faces on the list. Pie the wrong face and you lose points. Every stage has a different number of targets, so read the list before you start.",
+      "controls": "Switch between two views: the raccoon from behind, and the pie gun's scope. Both can slide across the building. Controls can be rebound in the options menu, with control presets.",
+      "modes": "Single player, through the stages and buildings.",
+      "tips": "Memorize the hit list before you start firing. Use the scope view for faraway windows and the raccoon view to see the whole building. Don't fire at every face that pops up. Wrong hits cost points. Turn down the music in the options menu if you need to concentrate.",
+      "story": "I wanted a twist on whack-a-mole that felt like a cartoon caper. A raccoon robber with a pie gun fit the RJ world perfectly, and it let me bring back the animal characters from my other games as the targets.",
+      "updates": "First release"
     },
     {
       "id": "keystone-drift",
@@ -672,5 +679,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:16:45.257Z"
+  "updated": "2026-12-07T18:18:12.339Z"
 }
