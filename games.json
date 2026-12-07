@@ -390,7 +390,14 @@
         "classic",
         "2p"
       ],
-      "description": "your favorite tic tac toe port translated to the 8 bit style. play against friends or bots and use your brain to out smart them in tic tac toe"
+      "description": "your favorite game, tic tac toe translated with its own port to the 8 bit style. play against friends or bots and use your brain to out smart them in tic tac toe. try to go first if you want the advantage, but if you go second remember your defense.",
+      "about": "RJ's 8-Bit Tic Tac Toe is the game everyone knows, redrawn in NES-style pixel art with an arcade menu. Two players take turns marking squares on a three-by-three grid, trying to get three in a row. It's a perfect game for a quick break, and a good one for younger players.",
+      "howto": "One player is X and the other is O. Take turns placing your mark in an empty square. The first player to get three marks in a row, across, down or diagonally, wins. If all nine squares fill up with no winner, the game is a draw.",
+      "controls": "arrow key to select your tile",
+      "modes": "Vs bot: play against the computer. Local: two players take turns on the same computer. Online: play a friend on another computer by sharing a room code.",
+      "tips": "If you go first, take the center square. It's part of the most possible lines. Always check whether your opponent is one move away from three in a row, and block them. Corners are stronger than edges, because each corner is part of three possible lines. Set up two ways to win at once, so your opponent can only block one.",
+      "story": "Tic tac toe is one of the first games most people learn, so it belonged in my 8-bit series. I gave it an arcade menu and NES-style art, and added online play so you can play a friend who isn't sitting next to you.",
+      "updates": "First release"
     },
     {
       "id": "rj-s-ping-pong",
@@ -574,5 +581,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:44:18.011Z"
+  "updated": "2026-12-07T17:47:12.806Z"
 }
