@@ -406,7 +406,14 @@
         "classic",
         "2p"
       ],
-      "description": "classic game of ping pong on a 2d screen where you hit a white square back and fort and defend your side. their are a bunch of others games added that are worth a try aswell."
+      "description": "classic game of ping pong on a 2d screen where you hit a white square back and fort and defend your side. their are a bunch of others games added that are worth a try aswell.",
+      "about": "RJ's Ping Pong is my take on the very first arcade paddle game, with classic Atari-style graphics. It's not just one game, either. There's regular ping pong, a hockey-style version, and at least five different game modes in total. an arcade legend that still holds up.",
+      "howto": "Each player controls a paddle on one side of the screen. Hit the ball back to your opponent, and score a point whenever they miss. The ball bounces off the top and bottom of the screen, so you can use the walls to aim. First to the winning score wins.",
+      "controls": "up and down arrows, ws, mouse cursor",
+      "modes": "Two players on the same computer. Two players online with a room code.",
+      "tips": "Hit the ball near the edge of your paddle to send it at a sharper angle. Bounce the ball off the walls to get it past your opponent. Get back to the middle after every hit, so you can reach the next shot. Try the hockey version once you've mastered the classic one.",
+      "story": "The paddle game is where arcade games started, so it had to be part of my 8-bit series. I renamed it RJ's Ping Pong to keep it my own, and added a hockey-style version and extra modes so there's more to play than the original.",
+      "updates": "Update: renamed to RJ's Ping Pong"
     },
     {
       "id": "rj-s-rubber-hose-rally",
@@ -567,5 +574,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:41:28.761Z"
+  "updated": "2026-12-07T17:44:18.011Z"
 }
