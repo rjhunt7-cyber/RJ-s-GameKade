@@ -339,7 +339,14 @@
         "horror",
         "1p"
       ],
-      "description": "Knightmares is a solo horror game where you play as a knight who must uncover the mystery of what has happened in the kingdom, you go around collecting books with keys you are given at the start of each round. Each key acts as a compass after holding it for a certain amount of time, but every second you hold the key it calls Them....."
+      "description": "Knightmares is a solo horror game where you play as a knight who must uncover the mystery of what has happened in the kingdom, you go around collecting books with keys you are given at the start of each round. Each key acts as a compass after holding it for a certain amount of time, but every second you hold the key it calls Them.....",
+      "about": "Knightmares is a horror game where you play a knight lost in a dark medieval world. Explore a castle on a cliff, the Blackwood forest, a village and a graveyard, lit only by the lantern in your gauntlet. Seven court members have turned into monsters, and each one hunts you in its own way. Find lore books and clues to learn what happened, and find the key to the castle. This game contains scary content, with loud sounds, jumpscares and graphic images, and shows a warning every time it starts.",
+      "howto": "Explore the world to find lore books, clues and helpful items. Each place has one perk item, like a short stun. The castle gate stays closed until you take the key, but holding the key reveals where you are to the monsters. Hide when they come for you, then win a quick hiding minigame to stay hidden. In the final round, face your worst knightmare: return to the castle and burn it.",
+      "controls": "Q: crawl Space: hiding minigame, wasd for movement",
+      "modes": "single player story mode",
+      "tips": "Listen to the music. It fades out when a monster is near. Don't hold the key longer than you need to. It tells the monsters where you are. Read the lore books. They hint at how each monster hunts. Save your perk items for when you really need them.",
+      "story": "Knightmares started from my own concept art of the seven court members and their castle. I wanted a horror game that felt grainy and off-putting, like the indie horror games I play, with lore hidden all around the world for people who look for it.",
+      "updates": "Update: rebuilt from scratch as a new version Update: night look with dark blue shadows and orange lights First release"
     },
     {
       "id": "meme-fighter",
@@ -693,5 +700,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:25:01.198Z"
+  "updated": "2026-12-07T18:26:35.122Z"
 }
