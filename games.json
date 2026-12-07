@@ -29,7 +29,14 @@
         "party",
         "multi"
       ],
-      "description": "tag is a universal childhood game and 8 bit tag aims to capture that experience in a 2d arcade style game with your friends. you can play with a large party of friends, every round is 2 minutes and their is 10 rounds in a game. If you are tagged than you are it! and if your it when the timer runs out, you lost the round."
+      "description": "tag is a universal childhood game and 8 bit tag aims to capture that experience in a 2d arcade style game with your friends. you can play with a large party of friends, every round is 2 minutes and their is 10 rounds in a game. If you are tagged than you are it! and if your it when the timer runs out, you lost the round.",
+      "about": "8 Bit Tag is a fast game of tag drawn in the style of early arcade games. Every player is a stick figure in a color they pick, with a name they choose. One player starts as \"it\" and has to chase everyone else down. The arenas are 2D maps full of obstacles and pathways, and a new one is picked at random every game, so you never know which layout you'll get. The arena also shrinks when fewer people are playing, so the chase never drags.",
+      "howto": "When the round starts, one player is \"it.\" If you're it, chase another player and touch them to pass it on. If you're not it, keep moving and use the obstacles to stay out of reach. Each round lasts two minutes, and a full game is five rounds. Pick your color and name before you start, so your friends know who they're chasing.",
+      "controls": "W: move up A: move left S: move down D: move right",
+      "modes": "Bots: play against computer players, and choose how many bots join the game. Multiplayer: the host starts a game and shares a code, then friends click Join and type it in. Everyone waits in a lobby until the host starts the game.",
+      "tips": "Use obstacles as shields: running around a wall makes it hard for \"it\" to reach you. Don't get trapped in a corner. Always leave yourself a way out. When you're it, cut through the narrow pathways instead of chasing the long way around. Watch who just got tagged, because they'll be looking for the closest target.",
+      "story": "I wanted a game anyone could jump into in seconds, with the look of the earliest arcade games. Tag felt perfect because everyone already knows the rules. The hard part was the maps. Early versions were too easy to run around, so I added more obstacles and pathways until every map made you think about where to run.",
+      "updates": "Update: harder maps with more obstacles and pathways Update: arena size now changes with the number of players First release"
     },
     {
       "id": "a-pets-9-to-5",
@@ -532,5 +539,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-11-17T20:27:38.969Z"
+  "updated": "2026-12-07T17:25:42.414Z"
 }
