@@ -529,7 +529,14 @@
         "multi"
       ],
       "thumbnail": "games/rjs-bot-cage-combat.jpg?v=mw3zx9u3",
-      "description": "Bot Cage Combat is a game where you get to live the life of a bot fighter, customize your robot to compete against other robots, select different weapons and defense tools for the best resulting robot for the competition, each part you add effects your stats in different ways so choose wisely, then get into the cage and fight!!!"
+      "description": "Bot Cage Combat is a game where you get to live the life of a bot fighter, customize your robot to compete against other robots, select different weapons and defense tools for the best resulting robot for the competition, each part you add effects your stats in different ways so choose wisely, then get into the cage and fight!!!",
+      "about": "RJ's Bot Cage Combat is a robot fighting game inspired by real bot battles. You start with a blank robot and build it into a fighting machine, then send it into an octagon cage to fight. Building is half the game: there are 40 blank bodies and 30 attachments for offense and defense. Every stat is visible, but you only get a limited number of changes, so you have to build smart for your play style. Builds happen in a 2D garage, and fights are in a blocky 3D world with the look of a gritty 90s comic book.",
+      "howto": "Pick a body in the garage, then add attachments and set up your robot. You can build for strength, for speed, or for lots of defense, but you can't have everything, so choose what fits how you like to fight. Then take it into the cage and battle another robot one on one. There are 30 cage maps with their own obstacles.",
+      "controls": "cursor, wasd, right click, left click.",
+      "modes": "1 player vs the computer. 2 players on the same keyboard. 2 players online. Party mode: a lobby of up to 8 players that sets up a random tournament.",
+      "tips": "Decide your play style before you spend your changes: fast, strong or tough. Check your stats after every change. They show exactly what each part does. Use the cage's obstacles to block hits and line up your attacks. In party mode, watch the other fights to learn your next opponent's build.",
+      "story": "I love watching real robot battles, where the builds matter as much as the fight. I wanted a game where your robot is yours from the first bolt. The comic book style comes from the dark, gritty comics of the 90s, and the crown above the cage makes every fight feel like a title match.",
+      "updates": "First release"
     },
     {
       "id": "rjs-frozen-kitchen",
@@ -616,5 +623,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:59:40.106Z"
+  "updated": "2026-12-07T18:01:44.649Z"
 }
