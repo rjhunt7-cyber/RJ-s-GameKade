@@ -112,7 +112,14 @@
         "arcade",
         "2p"
       ],
-      "description": "Ballistic is a \"beat em up\" side-scroller that stays faithful to the classic arcade style. You play either solo or with a duo and try to progress by using various weapons and your fists against waves of enemies from every corner from the street life, follow along with the story and see how far you can make it."
+      "description": "Ballistic is a \"beat em up\" side-scroller that stays faithful to the classic arcade style. You play either solo or with a duo and try to progress by using various weapons and your fists against waves of enemies from every corner from the street life, follow along with the story and see how far you can make it.",
+      "about": "Ballistic is a side-scrolling shooter and brawler with the look of a 16-bit console from the late 80s and early 90s. You fight your way across a gritty, graffiti-covered city full of street gangs, through ten long levels set in different parts of town. Each level has mini-bosses and cutscenes, and three music tracks per level shuffle as you play.",
+      "howto": "Move through each level from left to right, taking down the gangs in your way. Mix shooting with up-close hits, block to protect yourself, and grab anything useful you find along the way. Beat the mini-bosses to push deeper into the city.",
+      "controls": "space: jump, Mouse buttons: hit, E: pick up, Right mouse button: block",
+      "modes": "Single player. Local co-op: two players on one device. Online co-op: host a game and let a friend join with a room code.",
+      "tips": "Block when an enemy winds up an attack, then hit back. Pick up everything you can. It might be exactly what you need for the next fight. Learn each mini-boss's pattern before you go all in. Bring a friend. Two players can cover each other's backs.",
+      "story": "I grew up loving old side-scrolling shooters and brawlers, and I wanted to make one with my own setting: a gritty city covered in graffiti. I added co-op from the start, because these games are better with a friend next to you or online.",
+      "updates": "First release"
     },
     {
       "id": "belfry-bat",
@@ -602,5 +609,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:55:14.345Z"
+  "updated": "2026-12-07T17:57:36.822Z"
 }
