@@ -135,7 +135,14 @@
         "1p"
       ],
       "thumbnail": "games/belfry-bat.jpg?v=mvv2yhkm",
-      "description": "Belfry Bat is a stamina based game where the player must keep the bat in the middle of the screen, the bat will constantly fall and if it falls to far before hitting space and flapping upward then it shall hit an obstacle or the ground. the game keeps a score of how far you make it each time, always try to beat your personal best!"
+      "description": "Belfry Bat is a stamina based game where the player must keep the bat in the middle of the screen, the bat will constantly fall and if it falls to far before hitting space and flapping upward then it shall hit an obstacle or the ground. the game keeps a score of how far you make it each time, always try to beat your personal best!",
+      "about": "Belfry Bat is a one-button flying game with a spooky twist. You're a little bat flapping through a gothic bell tower, dodging stone obstacles. The 8-bit art is inspired by classic castle games, with dark colors and a haunted mood.",
+      "howto": "The bat falls on its own, so flap to keep it in the air. Fly through the gaps in the stone without touching anything, and see how far you can get.",
+      "controls": "Space bar: flap Mouse click: flap",
+      "modes": "single player",
+      "tips": "Tap, don't hold. Small, steady flaps are easier to control than big ones. Stay near the middle of each gap, not the edges. Find a rhythm. Most runs end when you panic and flap too fast. Look at the next gap as soon as you clear the one in front of you.",
+      "story": "Everyone knows the one-button flying games, and I wanted my own spin on one. Making the bird a bat and the pipes the stones of a gothic bell tower gave it a spooky castle feel, with 8-bit art inspired by the classic castle games.",
+      "updates": "First release"
     },
     {
       "id": "block-party",
@@ -609,5 +616,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:57:36.822Z"
+  "updated": "2026-12-07T17:58:53.656Z"
 }
