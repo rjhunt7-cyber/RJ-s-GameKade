@@ -90,7 +90,14 @@
         "sports",
         "1p"
       ],
-      "description": "Ball parkour is a game based on players stamina, you control a ball and try not to fall off the edge as it gets faster and more obstacles appear in your path. try to make it as long as you can and the top of the screen will record how far you go, always try to beat your own personal best!!!"
+      "description": "Ball parkour is a game based on players stamina, you control a ball and try not to fall off the edge as it gets faster and more obstacles appear in your path. try to make it as long as you can and the top of the screen will record how far you go, always try to beat your own personal best!!!",
+      "about": "Ball Parkour is an endless 3D rolling game. You control a ball racing down a sloped course full of obstacles, and the run goes on until you fall off the path or crash into something. There's no way to slow down, and the longer you survive, the faster the ball rolls, so every run gets harder. There are about 20 balls to choose from, including a golf ball, a soccer ball and a baseball, and each ball's map is themed after its sport.",
+      "howto": "Pick a ball and start rolling. Steer left and right to stay on the path and dodge the obstacles. Your score climbs the longer you last. Falling off the course or hitting an obstacle ends the run, so try to beat your best score.",
+      "controls": "W, A, S, D: steer the ball",
+      "modes": "Single player. Choose your ball, and the map changes to match it. A graphics quality setting lets it run smoothly on slower laptops.",
+      "tips": "Make small, early moves instead of big last-second swerves. At high speed, big moves send you off the edge. Look further down the course as you speed up, so you see obstacles sooner. If the game stutters, lower the graphics setting. A smooth game is easier to control. Try different balls. Each one has its own sport-themed map.",
+      "story": "I wanted a game you could play for a minute or an hour. An endless runner was perfect, but I wanted it in 3D with a ball instead of a person. Making the speed climb nonstop keeps every run tense, and giving each ball its own sport-themed map makes trying new balls worth it.",
+      "updates": "Update: more realistic ball physics and more creative maps Update: the course now slopes downhill and speed keeps rising the longer you survive Update: slower score counter and maps themed on each ball's sport Update: graphics quality option for low-end laptops, and a better-looking menu First release"
     },
     {
       "id": "ballistic",
@@ -595,5 +602,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:53:48.481Z"
+  "updated": "2026-12-07T17:55:14.345Z"
 }
