@@ -1528,6 +1528,11 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
 .shelf > .flip:nth-child(n) { --tilt: 0deg; }
 .shelf > .flip .flip__inner { transform: none; }
 .shelf > .flip:hover .flip__inner, .shelf > .flip:focus-within .flip__inner { transform: translateY(-6px); }
+/* normal mode is flat 2D: no side or top panels, no bottom lip. The 3D cartridge only appears in the flip-around details view. */
+.shelf > .flip { perspective: none; }
+.shelf > .flip .c3 { display: none !important; }
+.shelf .cart::after { display: none !important; content: none !important; }
+.shelf .flip__face.cart { padding-bottom: 14px; }
 </style>
 <!--ADS-HEAD-START--><!--ADS-HEAD-END-->
 </head>
