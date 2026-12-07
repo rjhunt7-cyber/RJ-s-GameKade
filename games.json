@@ -279,7 +279,14 @@
         "arcade",
         "multi"
       ],
-      "description": "Grave Rush 3d is Grave rush translated to the 3d world with the addition of multiplayer. it is a simple arcade game where you try to survive as many rounds of zombie waves as you can, throughout the rounds you can upgrade weapons, pick up new weapons, use perks and every round you must refill your ammo, but be careful with your shots, you get enough ammo to kill as many zombies that spawn, no more, no less."
+      "description": "Grave Rush 3d is Grave rush translated to the 3d world with the addition of multiplayer. it is a simple arcade game where you try to survive as many rounds of zombie waves as you can, throughout the rounds you can upgrade weapons, pick up new weapons, use perks and every round you must refill your ammo, but be careful with your shots, you get enough ammo to kill as many zombies that spawn, no more, no less.",
+      "about": "Grave Rush is a zombie survival game played round by round. Fight off the undead, keep an eye on your stats, and survive as many rounds as you can. The 3D version is drawn in the style of classic early-90s console shooters, where 2D art is made to look 3D. Friends can join you, and there are five new guns.",
+      "howto": "Each round brings in more zombies. Take them out and survive to the next round. Your stats and the current round are always shown on screen.",
+      "controls": "wasd, mouse, right click",
+      "modes": "Co-op in the 3D version: friends can join your game and help you survive.",
+      "tips": "Keep moving. Standing still lets the zombies surround you. Stick together in co-op and watch each other's backs.",
+      "story": "Grave Rush started as an arcade-style zombie game I made. Later I rebuilt it in 3D, in the style of early-90s console shooters, and added co-op so friends could survive the rounds together.",
+      "updates": "Update: 3D version with co-op and five new guns Update: custom on-screen display showing your stats and the current round First release"
     },
     {
       "id": "hit-man-pie",
@@ -665,5 +672,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:11:01.937Z"
+  "updated": "2026-12-07T18:16:45.257Z"
 }
