@@ -383,7 +383,14 @@
         "arcade",
         "multi"
       ],
-      "description": "Monolith Dominion is a civilization game where you and other civilizations live side by side developing farm land, and your economy for resources to use for raising armies and preparing your people for defending the civilization you have created. if you have a stale mate with another civilization you can create a building to end the game in 15 minutes."
+      "description": "Monolith Dominion is a civilization game where you and other civilizations live side by side developing farm land, and your economy for resources to use for raising armies and preparing your people for defending the civilization you have created. if you have a stale mate with another civilization you can create a building to end the game in 15 minutes.",
+      "about": "Monolith Dominion is a real-time strategy game set in space, played from an isometric view like the classic strategy games of the late 90s. Lead one of 45 original civilizations, gather resources, build your base, grow your population, trade, and advance through the ages to outplay your rivals. The look mixes brutalist buildings with a classic science-fiction feel, drawn as detailed pixel sprites, and it's backed by 70s and 80s-style science-fiction music. Every civilization speaks its own made-up language.",
+      "howto": "Start with a small base and a few workers. Build houses so your population can grow, gather resources, and expand your economy. Then build your army, advance to new ages, and take down your opponents. Scouts can auto-explore the whole map for you. Cantors can convert enemy units to your side. For long games, you can win by building a wonder. [Delete this page if Monolith Dominion isn't on the site yet]",
+      "controls": "W, A, S, D: move the camera A zoom slider changes how close you are. Every control can be rebound. A Mobile Mode button switches to touch controls.",
+      "modes": "Story campaigns, each following one civilization. Custom lobby: play against bots or friends, up to 8 players, with a room code. Bots have four difficulties: Easy, Standard, Hard and Brutal. Only Brutal gets extra resources. Team games or free-for-all.",
+      "tips": "Keep building houses. A stalled population means a stalled economy. Use the scout's auto-explore button early to find resources. Start on Easy or Standard bots while you learn your civilization. Each civilization has its own advantages, so learn yours.",
+      "story": "I grew up on classic real-time strategy games, and I wanted one set in space with civilizations I made up myself. The look came from wanting something heavy and strange, like old science fiction: brutalist stone, desert worlds and wrecked ships.",
+      "updates": "First release"
     },
     {
       "id": "monsters-vs-androids",
@@ -714,5 +721,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:30:20.240Z"
+  "updated": "2026-12-07T18:31:28.204Z"
 }
