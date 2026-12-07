@@ -324,7 +324,14 @@
         "racing",
         "multi"
       ],
-      "description": "Keystone drift is a passion project that is constantly being updated, it is a driving game based in a real life area in Pennsylvania with crazy twisty roads and normal highways, drive where you will and drive fast enough and smart enough to evade the cops, you get the options of 2 pov's, 3rd person from the back of the car, and hitting v will switch the pov to 1st person in the drivers seat."
+      "description": "Keystone drift is a passion project that is constantly being updated, it is a driving game based in a real life area in Pennsylvania with crazy twisty roads and normal highways, drive where you will and drive fast enough and smart enough to evade the cops, you get the options of 2 pov's, 3rd person from the back of the car, and hitting v will switch the pov to 1st person in the drivers seat.",
+      "about": "Keystone Drift is a 3D multiplayer drifting game set on the real back roads of central Pennsylvania's Susquehanna Valley. The map is built from real roads, with real bodies of water like Penns Creek, and the style is inspired by the racing scenes of classic drift anime. There are about 30 cars from made-up brands based on real carmakers, each with its own stats and drivetrain. Front-wheel drive, rear-wheel drive and all-wheel drive cars each slide differently.",
+      "howto": "Pick a car, check its stats, and hit the road. You spawn somewhere random on the map, with challenges at points of interest to drive to. Race your friends, take on challenges, and earn money for paint and performance upgrades. Watch out for the police on the highway: drive fast enough and a chase starts. Duck onto a back road and stay out of sight for 15 seconds to escape.",
+      "controls": "Every key can be rebound in the controls menu. Q: downshift E: upshift V: first-person view Tab: switch to manual shifting in an automatic car Handbrake for drifts: space bar",
+      "modes": "Free roam with up to 8 players: the host makes a room and shares the code. Races started from the lobby, and challenges in free roam. About 4 race maps besides free roam, with your place shown at the bottom left. The host can change the weather (clear, rain or snow) and the time of day from the pause menu. Choose manual or automatic at car select.",
+      "tips": "Use the handbrake to start a drift, then steer into the slide. Each drivetrain slides differently. Try a few cars before picking a favorite. Click a pin on the map to get a route line to follow. Getting chased? Get off the highway and out of sight.",
+      "story": "I grew up around these roads, and I wanted to drift them with my friends. Building the map from the real roads of the Susquehanna Valley makes it feel like home, down to the creeks and the turns I know by heart.",
+      "updates": "Update: first-person view with detailed interiors in every car Update: manual or automatic shifting at car select Update: reworked drifting and easier crash recovery Update: race maps, map pins with route lines, and fast travel Update: rebuilt from scratch as a full 3D game with a bigger map First release"
     },
     {
       "id": "knightmares",
@@ -728,5 +735,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:32:43.491Z"
+  "updated": "2026-12-07T18:34:18.914Z"
 }
