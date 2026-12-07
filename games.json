@@ -360,7 +360,14 @@
         "classic",
         "2p"
       ],
-      "description": "this is a game of connect four where you play against friends or bots to try and connect 4 pieces of your color the fastest."
+      "description": "this is a game of connect four where you play against friends or bots to try and connect 4 pieces of your color the fastest.",
+      "about": "RJ's 8-Bit 4 in a Row is the classic disc-dropping game redrawn in 8-bit pixel art, with an arcade-style menu like the cabinets of the 1980s. Two players take turns dropping discs into an upright grid, and the first to line up four of their own discs wins. It's quick to learn, and every game is different, because one disc can block your opponent and set up your own win at the same time.",
+      "howto": "Players take turns choosing a column and dropping a disc into it. The disc falls to the lowest open space. Get four of your discs in a row, across, up and down, or diagonally, before your opponent does. If the grid fills up with no line of four, the game is a draw.",
+      "controls": "players pick a column and drop a disc, for example click a column",
+      "modes": "Vs bot: play against the computer. Local: two players take turns on the same computer. Online: play a friend on another computer by sharing a room code.",
+      "tips": "Take the middle column early. It's part of more possible lines than any other column. Before every move, check whether your opponent can win on their next turn, and block them. Try to set up two threats at once, so your opponent can only block one. Watch out for the space right above your opponent's line. Dropping a disc there can let them finish it.",
+      "story": "This is part of my 8-bit series on the Gamekade, alongside 8 Bit Chess, RJ's Ping Pong and 8 Bit Tag. I wanted a set of classic games that look like they belong on an old console and play the same way they always have. Four in a row was an easy pick, because it's simple enough for anyone and still has real strategy.",
+      "updates": "First release"
     },
     {
       "id": "rj-s-8bit-tic-tac-toe",
@@ -539,5 +546,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:25:42.414Z"
+  "updated": "2026-12-07T17:27:45.456Z"
 }
