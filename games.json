@@ -419,7 +419,14 @@
         "arcade",
         "multi"
       ],
-      "description": "Pantheon clash is a brawling game where you and your friends can play in giant party lobby's or against bots, or even a normal 1v1. the characters are a collection from various mythological religions across the world. you can play as Sun Wukong using his staff to take on Ares and his war axe!!!"
+      "description": "Pantheon clash is a brawling game where you and your friends can play in giant party lobby's or against bots, or even a normal 1v1. the characters are a collection from various mythological religions across the world. you can play as Sun Wukong using his staff to take on Ares and his war axe!!!",
+      "about": "Pantheon Clash is a 2D platform fighter where legends from Norse, Greek, Egyptian and Chinese mythology battle each other, on maps based on the great myths. Every legend shares the same light attacks, but each one has signature heavy moves made just for them. Weapons arrive in a funny way: no legend starts with one, so Hermes flies in and drops a chest with a weapon whenever you don't have one.",
+      "howto": "Knock your opponents off the map to win. Use your light attacks, signature moves and combos, grab weapons from Hermes' chests, and throw weapons or items at your enemies. Cling to walls and wall jump to recover, and aim your signature moves with the direction keys.",
+      "controls": "emotes Right-click or scroll-wheel click: pick up a nearby weapon Shift + right-click: gravity cancel (on the keyboard and mouse preset) Choose from several control presets.",
+      "modes": "Bots, multiplayer and a random queue. Host a room with a code: 1v1, 2v2, 3v3 or free-for-all custom lobbies. Ranked 1v1, 2v2 and 3v3, where a higher rating means a higher rank. Random character and random map options.",
+      "tips": "Learn one legend's signature moves well before switching. Always grab Hermes' chest when you're out of a weapon. Use wall jumps to get back to the stage after a big hit. Each legend has at least 3 skins and 15 color presets, so make yours stand out.",
+      "story": "I love platform fighters and I love mythology, so I put them together. Using four mythologies equally lets gods and heroes from opposite sides of the world fight each other. Hermes dropping the weapons was my favorite idea, because it fits him perfectly.",
+      "updates": "Update: wall cling, wall jump and gravity cancel Update: signature moves can be aimed, with better animations Update: weapons delivered by Hermes, and throwable weapons and items First release"
     },
     {
       "id": "rj-s-8-bit-pool",
@@ -700,5 +707,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:26:35.122Z"
+  "updated": "2026-12-07T18:27:56.178Z"
 }
