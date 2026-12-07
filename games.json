@@ -439,7 +439,14 @@
         "multi"
       ],
       "thumbnail": "games/rjs-8-bit-hungry-howlers.jpg?v=mw5cngu0",
-      "description": "in this game you are a predator that needs fed!! use your special moves to lure prey to your mouth and gobble them up!! play as the fox or wolf, or you can play as the hygiene or the cayote, each animal has a different ability tailored to their personality."
+      "description": "in this game you are a predator that needs fed!! use your special moves to lure prey to your mouth and gobble them up!! play as the fox or wolf, or you can play as the hygiene or the cayote, each animal has a different ability tailored to their personality.",
+      "about": "RJ's 8-Bit Hungry Howlers is a wild party game for up to four players. Instead of hippos chomping marbles, you play as hungry foxes, wolves, coyotes and hyenas trying to catch more prey than anyone else. The predators are drawn like cartoon villains, scheming and a little unhinged, in a loud cartoon art style.",
+      "howto": "Each player controls one predator. Prey comes into play, and every predator races to grab as much of it as possible before the others do. Whoever has caught the most prey at the end wins.",
+      "controls": "space, shift",
+      "modes": "Local play for up to four players, with a different screen for each number of players. Online multiplayer with friends.",
+      "tips": "Timing matters more than speed: wait for prey to come close before you grab. Keep an eye on the other predators, and grab what they're aiming for.",
+      "story": "I wanted a party game for my 8-bit series, and the hungry hippo idea was perfect for it. Swapping the hippos for foxes, wolves, coyotes and hyenas made it fit the RJ world, and drawing them like old cartoon villains made every round funnier.",
+      "updates": "First release"
     },
     {
       "id": "rjs-8-bit-worm",
@@ -560,5 +567,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:36:48.939Z"
+  "updated": "2026-12-07T17:40:15.026Z"
 }
