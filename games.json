@@ -651,7 +651,14 @@
         "arcade",
         "1p"
       ],
-      "description": "RJ's nutty adventure is a classic side scroller action packed game where we focus on the gamekades mascot RJ the squirrel, in this game your stomping on enemies jumping on platforms and making your way to the goal of each level, in each world their is a boss to fight and at the end, the EVIL AJ the rottweiler."
+      "description": "RJ's nutty adventure is a classic side scroller action packed game where we focus on the gamekades mascot RJ the squirrel, in this game your stomping on enemies jumping on platforms and making your way to the goal of each level, in each world their is a boss to fight and at the end, the EVIL AJ the rottweiler.",
+      "about": "RJ's Nutty Adventure is a 16-bit side-scrolling platformer starring RJ, the sly squirrel mascot of the Gamekade. AJ the Rottweiler has stolen RJ's acorns, and RJ is going to get them back. The adventure runs through three forest worlds with graphics and music in the style of 16-bit consoles, and each world has at least four music tracks that shuffle as you play. It's the first game in a planned trilogy.",
+      "howto": "Run and jump through each stage, get past the enemies, and solve the puzzles along the way. Some tree doors are locked: find the key, then press W at the door to unlock it and go inside. Locked doors can take you to other parts of the stage. Reach the end of a stage by running into RJ's squirrel hole in a tree. At the end of the journey, face AJ in the final boss fight.",
+      "controls": "jump, and unlock and enter a tree door when you have the key Keyboard: move Mouse buttons: actions Every key can be changed in the options menu.",
+      "modes": "Story mode across three worlds. Your progress is saved, and level select lets you replay any stage. The options menu has volume settings and key bindings.",
+      "tips": "Look out for keys. They open the locked tree doors. Learn each enemy's pattern. They all move in their own way. Replay earlier stages from level select if a later one gets too hard. Turn the music up. Every world has its own shuffled soundtrack.",
+      "story": "RJ is the mascot of the whole Gamekade, so he needed his own adventure. I wanted it to feel like the 16-bit platformers I love, but clearly its own thing, with tree doors, squirrel holes and enemies that aren't copies of anything else. It's part one of a trilogy, so RJ and AJ will be back.",
+      "updates": "Update: stages end with RJ running into a squirrel hole in a tree Update: longer stages with puzzles and key-locked tree doors Update: at least four shuffled music tracks per world Update: new enemy designs with their own gimmicks First release"
     },
     {
       "id": "rowdy-links",
@@ -707,5 +714,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:27:56.178Z"
+  "updated": "2026-12-07T18:30:20.240Z"
 }
