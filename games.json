@@ -193,7 +193,14 @@
         "arcade",
         "2p"
       ],
-      "description": "Cob and Dune is a co op game meant for 2 friends to progress through series of levels that require team work, problem solving, and a cool temper. You and your friend make it throughout the levels by using your characters unique trait, cob is a clay monster and dune is a sand monster."
+      "description": "Cob and Dune is a co op game meant for 2 friends to progress through series of levels that require team work, problem solving, and a cool temper. You and your friend make it throughout the levels by using your characters unique trait, cob is a clay monster and dune is a sand monster.",
+      "about": "Cob and Dune is a two-character puzzle platformer about sand and mud, in the style of the classic two-player element games. You control two heroes, one made of mud and one made of sand, and they need each other to get through every level. Work together to get both of them to the exit.",
+      "howto": "Each character can safely cross some hazards but not others, so you'll have to choose who goes where. Work as a team to solve each level's puzzles, then get both characters to their exits to finish it.",
+      "controls": "WASD for movment",
+      "modes": "2 player local or online",
+      "tips": "Plan for both characters at once. Most puzzles need the two of them working together. Look at the whole level before you start, so you know which character has to take which path. Don't rush. Watch where each character steps before you move.",
+      "story": "I loved playing two-player puzzle games where each character can only survive their own element. I wanted my own take on that idea with something different from fire and water, so I went with sand and mud, two things you'd never expect to be heroes.",
+      "updates": "First release"
     },
     {
       "id": "dead-chamber",
@@ -762,5 +769,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T18:54:32.824Z"
+  "updated": "2026-12-07T18:55:58.113Z"
 }
