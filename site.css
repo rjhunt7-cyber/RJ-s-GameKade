@@ -1482,6 +1482,31 @@ html.has-title body::before { content: ''; position: fixed; inset: 0; z-index: 9
 .car__more-ico { display: inline-grid; place-items: center; width: 28px; height: 28px; background: var(--coin); color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
 .car__more-ico svg { width: 18px; height: 18px; }
 
+/* cartridges: the dark edge is drawn inside every panel (not outside with cut pixel corners), so front, top and sides meet cleanly */
+.flip__face.px { box-shadow: inset 0 0 0 4px var(--ink), inset 0 8px 0 0 var(--hi), inset 0 -8px 0 0 var(--lo) !important; }
+.c3--l, .c3--r, .c3--t, .c3--b { box-shadow: inset 0 0 0 4px var(--ink); }
+.shelf .c3 > *, .inspect .c3 > * { display: none !important; }   /* the spine label only belongs in Shelf mode */
+.car .c3--l, .car .c3--r { box-shadow: inset 0 0 0 4px var(--ink), inset 4px 4px 0 4px var(--plastic-hi), inset -4px -4px 0 4px var(--plastic-lo) !important; }
+.car .c3--t { box-shadow: inset 0 0 0 4px var(--ink) !important; }
+
+/* the welcome / about section under the games, and the devlog list */
+.intro { max-width: 1120px; margin: 8px auto 40px; padding: 0 24px; }
+.intro__card { --bg: var(--deep); padding: 26px 30px; color: var(--moon); }
+.intro h2 { margin: 0 0 14px; font-size: 24px; line-height: 30px; color: var(--coin); font-weight: normal; }
+.intro h3 { margin: 22px 0 10px; font-size: 16px; line-height: 20px; color: var(--electric); font-weight: normal; }
+.intro p, .intro li { font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.intro p { margin: 0 0 14px; }
+.intro ul { margin: 0; padding-left: 20px; }
+.intro a { color: var(--coin); }
+@media (max-width: 600px) { .intro { padding: 0 12px; } .intro__card { padding: 18px; } }
+.owner details.pagebox { margin: 10px 0 4px; }
+.owner details.pagebox > summary { cursor: pointer; font-size: 14px; color: var(--coin); padding: 6px 0; }
+.owner .page-meter { margin: 4px 0 10px; font-size: 13px; color: var(--electric); }
+.owner .page-meter.is-low { color: #ffb36b; }
+.owner textarea[data-part] { min-height: 90px; }
+.owner .post-list { list-style: none; margin: 0 0 14px; padding: 0; }
+.owner .post-list li { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 2px dashed rgba(168, 232, 72, .25); }
+
 /* game pages */
 body.gamepage { min-height: 100vh; display: flex; flex-direction: column; }
 .gp { flex: 1; width: 100%; max-width: 1120px; margin: 0 auto; padding: 36px 24px 48px; }
@@ -1493,4 +1518,11 @@ body.gamepage { min-height: 100vh; display: flex; flex-direction: column; }
 .gp__desc p { margin: 0 0 14px; }
 .gp__play { display: inline-flex; margin-top: 8px; }
 .gp__note { color: var(--ice); font-size: 14px; margin: 16px 0 0; }
-@media (max-width: 760px) { .gp__card { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 20px; } .gp { padding: 20px 14px 32px; } }
+.gp__crumbs { font-size: 14px; color: var(--ice); margin: 0 0 16px; } .gp__crumbs a { color: var(--coin); }
+.gp__body { --bg: var(--deep); margin-top: 28px; padding: 26px 30px; color: var(--moon); }
+.gp__body h1 { margin-top: 0; } .gp__body h2, .gp__more h2 { font-size: 20px; line-height: 26px; color: var(--coin); margin: 0 0 10px; font-weight: normal; }
+.gp__sec + .gp__sec { margin-top: 24px; }
+.gp__body p, .gp__body li, .gp__more li { font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; } .gp__body p { margin: 0 0 14px; } .gp__body ul { margin: 0 0 8px; padding-left: 22px; }
+.gp__more { margin-top: 28px; color: var(--moon); } .gp__more ul { padding-left: 22px; } .gp__more a, .gp__body a { color: var(--coin); }
+.gp__posts { list-style: none; padding: 0; } .gp__posts li { padding: 12px 0; border-bottom: 2px dashed rgba(168,232,72,.25); }
+@media (max-width: 760px) { .gp__card { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 20px; } .gp { padding: 20px 14px 32px; } .gp__body { padding: 18px; } }
