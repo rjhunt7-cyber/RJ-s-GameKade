@@ -360,7 +360,7 @@
         "classic",
         "2p"
       ],
-      "description": "this is a game of connect four where you play against friends or bots to try and connect 4 pieces of your color the fastest.",
+      "description": "this is a game of connect four where you play against friends or bots to try and connect 4 pieces of your color the fastest. one player will be the red and the other will be yellow, if your finding that your friend is beating you to often, make sure to get your practice in with the bot!",
       "about": "RJ's 8-Bit 4 in a Row is the classic disc-dropping game redrawn in 8-bit pixel art, with an arcade-style menu like the cabinets of the 1980s. Two players take turns dropping discs into an upright grid, and the first to line up four of their own discs wins. It's quick to learn, and every game is different, because one disc can block your opponent and set up your own win at the same time.",
       "howto": "Players take turns choosing a column and dropping a disc into it. The disc falls to the lowest open space. Get four of your discs in a row, across, up and down, or diagonally, before your opponent does. If the grid fills up with no line of four, the game is a draw.",
       "controls": "players pick a column and drop a disc, for example click a column",
@@ -546,5 +546,5 @@
     }
   ],
   "count": 34,
-  "updated": "2026-12-07T17:27:45.456Z"
+  "updated": "2026-12-07T17:29:43.866Z"
 }
